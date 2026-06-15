@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
+import FloatingWhatsappButton from "@/components/FloatingWhatsappButton";
 import RecentProjectsSlider from "@/components/RecentProjectsSlider";
 import SmartNavbar from "@/components/SmartNavbar";
 import {
@@ -534,6 +535,8 @@ export default function Home() {
         <RecentProjectsSlider whatsappUrl={whatsappUrl} />
         <FaqAccordion />
       </main>
+
+      <FloatingWhatsappButton whatsappUrl={whatsappUrl} />
     </>
   );
 }
