@@ -11,6 +11,7 @@ type SitemapRoute = {
 // Novas rotas (ex: páginas por especialidade) entram aqui, sem precisar tocar no resto do arquivo.
 const routes: SitemapRoute[] = [
   { path: "", changeFrequency: "weekly", priority: 1 },
+  { path: "/privacidade", changeFrequency: "yearly", priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
