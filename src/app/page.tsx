@@ -20,30 +20,19 @@ const whatsappText = encodeURIComponent(
   "Olá! Quero um site profissional para meu consultório.",
 );
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappText}`;
-
-const orthopedistSeoKeywords = [
-  "site para ortopedista",
-  "criacao de site para ortopedista",
-  "landing page para ortopedista",
-  "site para clinica ortopedica",
-  "desenvolvimento de site para medico ortopedista",
-  "seo para ortopedista",
-  "site medico para ortopedista",
-  "presenca digital para ortopedista",
-];
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.br";
 
 export const metadata: Metadata = {
-  title: "Site para Ortopedista | Landing Page e Site Medico de Alta Conversao",
+  title: "Site para Ortopedista em Fortaleza | Adryel Web",
   description:
-    "Criação de site para ortopedista com foco em autoridade, SEO local e mais agendamentos. Landing pages e sites médicos para consultórios de ortopedia.",
-  keywords: orthopedistSeoKeywords,
+    "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Site para Ortopedista | Landing Page e Site Medico de Alta Conversao",
+    title: "Site para Ortopedista em Fortaleza | Adryel Web",
     description:
-      "Projetos digitais para ortopedistas que precisam transformar reputação médica em autoridade online e mais contatos qualificados.",
+      "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
     url: "/",
     images: [
       {
@@ -56,20 +45,20 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Site para Ortopedista | Landing Page e Site Medico de Alta Conversao",
+    title: "Site para Ortopedista em Fortaleza | Adryel Web",
     description:
-      "Criação de site para ortopedista com foco em SEO, autoridade e conversão para consultórios de ortopedia.",
+      "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
     images: ["/twitter-image"],
   },
 };
 
 const marqueeItems = [
-  "Landing Pages",
-  "Sites Institucionais",
-  "Sistemas Web",
-  "Design UI/UX",
-  "SEO Técnico",
+  "SEO Local",
+  "Site para Ortopedista",
+  "Agendamento por WhatsApp",
+  "Conformidade CFM",
   "Alta Performance",
+  "Site para Clínica",
 ];
 
 const testimonials = [
@@ -77,6 +66,12 @@ const testimonials = [
     quote:
       "Foi um prazer enorme contar com o trabalho. Souberam ler, identificar e entregar exatamente o que estávamos buscando.",
     name: "Dr. Rafael Mendes",
+    role: "Ortopedista",
+  },
+  {
+    quote:
+      "O posicionamento ficou muito mais forte. Hoje os pacientes chegam com mais confiança e prontos para agendar.",
+    name: "Dra. Fernanda Lima",
     role: "Ortopedista",
   },
   {
@@ -90,12 +85,6 @@ const testimonials = [
       "A presença digital agora representa o tamanho da nossa empresa. Ficou profissional, clara e com foco em resultado.",
     name: "Giovanna",
     role: "GR Pré Moldados",
-  },
-  {
-    quote:
-      "O posicionamento ficou muito mais forte. Hoje os pacientes chegam com mais confiança e prontos para agendar.",
-    name: "Dra. Fernanda Lima",
-    role: "Ortopedista",
   },
   {
     quote:
@@ -115,10 +104,18 @@ const orthopedistStructuredData = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Adryel Web Studio",
-  url: "https://site-adryel.vercel.app",
+  url: siteUrl,
   description:
-    "Criação de site para ortopedista, landing pages e presença digital para consultórios de ortopedia com foco em SEO e conversão.",
-  areaServed: "Brasil",
+    "Criação de sites para ortopedistas e clínicas de ortopedia em Fortaleza, com SEO local e conformidade com a Resolução CFM 2.336/2023.",
+  telephone: "+5585984414455",
+  areaServed: {
+    "@type": "City",
+    name: "Fortaleza",
+    containedInPlace: {
+      "@type": "State",
+      name: "Ceará",
+    },
+  },
   audience: {
     "@type": "Audience",
     audienceType: "Ortopedistas e clínicas ortopédicas",
@@ -173,7 +170,7 @@ export default function Home() {
 
         {/* HERO */}
         <section className="animate-hero-enter relative z-10 mx-auto flex w-full max-w-7xl items-center px-4 pb-14 pt-24 md:px-6 md:pb-28 md:pt-36">
-          <div className="grid w-full gap-10 md:grid-cols-2 md:items-end md:gap-16">
+          <div className="grid w-full gap-10 md:grid-cols-2 md:items-center md:gap-16">
             {/* Coluna esquerda */}
             <div className="space-y-6 md:space-y-7">
               <div className="inline-flex items-center overflow-hidden rounded-full border border-white/20 bg-[rgba(10,10,10,0.55)]">
@@ -185,45 +182,45 @@ export default function Home() {
                 </span>
               </div>
               <h1 className="font-display text-[2rem] font-bold leading-tight text-white sm:text-[2.35rem] md:text-5xl lg:text-[3.2rem]">
-                Transformo seu site no reflexo real do que{" "}
-                <span className="text-[#0978E4]">seu consultório de ortopedia é hoje.</span>
+                Seu consultório de ortopedia merece aparecer{" "}
+                <span className="text-[#0978E4]">antes do concorrente.</span>
               </h1>
               <p className="max-w-md text-sm leading-relaxed text-white/60 md:text-base md:text-[#4B5563]">
-                Criação de site para ortopedista com posicionamento estratégico,
-                SEO e uma presença digital à altura da autoridade do seu
-                consultório.
+                Criação de site para ortopedistas com SEO local, agendamento
+                direto pelo WhatsApp e conformidade com as regras de
+                publicidade médica do CFM.
               </p>
-              <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center md:mt-52 md:gap-x-7">
+              <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center md:gap-x-7">
                 <Link
                   href={whatsappUrl}
                   className="inline-flex min-h-11 items-center gap-2.5 rounded-xl bg-[#042C53] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#053a6e] sm:px-5 md:gap-3 md:px-6 md:py-3.5 md:text-base"
                 >
                   <Image
                     src="/fotoPerfilBotãoWhatsapp.svg"
-                    alt="Foto"
+                    alt="Adryel Martins, desenvolvedor de sites para ortopedistas"
                     width={32}
                     height={32}
                     className="rounded-full object-cover"
                   />
-                  Chamar no Whatsapp
+                  Chamar no WhatsApp
                 </Link>
 
                 <div className="w-full max-w-[320px] rounded-2xl bg-white px-4 py-3 shadow-xl sm:max-w-[250px] md:hidden">
-                  <p className="font-display text-2xl font-bold text-[#042C53]">+94%</p>
+                  <p className="font-display text-2xl font-bold text-[#042C53]">4</p>
                   <p className="mt-1 text-[10px] leading-snug text-[#4B5563]">
-                    da confiança em um produto/serviço começa na primeira impressão do seu site
+                    consultórios de ortopedia já atendidos, com SEO local e posicionamento estratégico
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* Coluna direita — card 94% */}
+            {/* Coluna direita — prova social */}
             <div className="hidden md:flex md:justify-end">
               <div className="w-full rounded-2xl bg-white px-5 py-5 shadow-2xl md:max-w-[400px] md:px-8 md:py-7">
-                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">+94%</p>
+                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">4</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:mt-3 md:text-sm">
-                  da confiança em um produto/serviço começa na primeira impressão
-                  do seu site
+                  consultórios de ortopedia já atendidos, com SEO local e
+                  posicionamento estratégico
                 </p>
               </div>
             </div>
@@ -260,31 +257,31 @@ export default function Home() {
         <section id="pra-quem-e" data-nav-theme="light" className="bg-[#F5F3EF] px-6 py-20">
           <div className="mx-auto max-w-6xl">
             <h2 className="mb-12 font-[family-name:var(--font-poppins)] text-2xl font-semibold leading-tight text-gray-900 md:text-3xl">
-              O que trava o crescimento
+              O que faz um bom ortopedista
               <br />
-              <span className="text-[#4B5563]">de muitos negócios:</span>
+              <span className="text-[#4B5563]">ter agenda vazia:</span>
             </h2>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-4">
               {[
                 {
                   num: "1",
-                  title: "Posicionamento fraco",
-                  desc: "O lead não entende se seu negócio é para ele.",
+                  title: "Invisível na busca",
+                  desc: "O paciente procura “ortopedista em Fortaleza” e encontra o colega, não você.",
                 },
                 {
                   num: "2",
-                  title: "Baixa autoridade",
-                  desc: "O site não sustenta o preço que você cobra.",
+                  title: "Autoridade que não aparece",
+                  desc: "Sua formação e experiência não estão no site do jeito que estão no consultório.",
                 },
                 {
                   num: "3",
-                  title: "Não tem diferencial",
-                  desc: "São vistos só como mais um no mercado.",
+                  title: "Especialidade indefinida",
+                  desc: "Quem chega não entende se você trata joelho, coluna, ombro ou medicina esportiva.",
                 },
                 {
                   num: "4",
-                  title: "Desatualização",
-                  desc: "O site atual não reflete o momento atual.",
+                  title: "Caminho até a consulta",
+                  desc: "O paciente se interessa, não vê como marcar e desiste no meio.",
                 },
               ].map((item) => (
                 <div
@@ -333,7 +330,7 @@ export default function Home() {
 
                     <div>
                       <div className="mb-2 flex items-center justify-between text-xs text-gray-900">
-                        <span>Método Virada</span>
+                        <span>Método Consultório à Frente</span>
                         <span>6-12%</span>
                       </div>
                       <div className="h-9 rounded-full bg-[#D1D5DB] p-1">
@@ -350,7 +347,7 @@ export default function Home() {
                   <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
                     <Image
                       src="/imgPerfil2.svg"
-                      alt="Foto de perfil"
+                      alt="Adryel Martins, desenvolvedor de sites para ortopedistas, trabalhando no notebook"
                       fill
                       className="object-cover"
                       sizes="(max-width: 768px) 100vw, 40vw"
@@ -402,11 +399,59 @@ export default function Home() {
           </div>
         </section>
 
+        {/* CONFORMIDADE CFM */}
+        <section data-nav-theme="light" className="bg-[#F5F3EF] px-6 pb-20">
+          <div className="mx-auto max-w-6xl">
+            <div className="rounded-3xl border border-[rgba(0,0,0,0.06)] bg-white px-6 py-10 md:px-12 md:py-14">
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_1fr] md:gap-14">
+                <div className="font-[family-name:var(--font-poppins)]">
+                  <h2 className="text-2xl font-semibold leading-tight text-gray-900 md:text-3xl">
+                    Seu site dentro das regras do CFM
+                  </h2>
+                  <p className="mt-5 text-sm leading-relaxed text-[#4B5563] md:text-base">
+                    A publicidade médica é regulada pela Resolução CFM
+                    2.336/2023. Muito site bonito coloca o médico em risco de
+                    representação no CRM sem que ele perceba. Entrego o seu
+                    com identificação profissional completa, linguagem
+                    informativa e sem promessa de resultado.
+                  </p>
+                </div>
+
+                <ul className="space-y-4 font-[family-name:var(--font-poppins)]">
+                  {[
+                    "Nome, CRM e RQE exibidos conforme a norma",
+                    "Comunicação informativa, sem promessa ou garantia de resultado",
+                    "Sem uso irregular de imagens de antes e depois",
+                    "Sem sensacionalismo ou linguagem de urgência comercial",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-gray-900 md:text-base">
+                      <FaCheck className="mt-1 shrink-0 text-sm text-emerald-500" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <p className="mt-10 border-t border-[rgba(0,0,0,0.08)] pt-5 text-xs text-[#4B5563]">
+                Saiba mais em{" "}
+                <Link
+                  href="https://publicidademedica.cfm.org.br"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-2 hover:text-gray-900"
+                >
+                  publicidademedica.cfm.org.br
+                </Link>
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* COMO FUNCIONA */}
         <section id="como-funciona" data-nav-theme="light" className="bg-[#F5F3EF] px-6 py-20">
           <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
             <div className="mb-10 grid grid-cols-1 gap-4 md:mb-12 md:grid-cols-2 md:items-center md:gap-8">
-              <p className="text-lg font-medium text-[#4B5563] md:text-2xl">Método Virado</p>
+              <p className="text-lg font-medium text-[#4B5563] md:text-2xl">Método Consultório à Frente</p>
               <h2 className="max-w-md text-3xl font-semibold leading-tight text-gray-900 md:text-4xl">
                 Como transformo seu site em ativo de crescimento
               </h2>
@@ -416,7 +461,7 @@ export default function Home() {
               {[
                 {
                   title: "Diagnóstico",
-                  desc: "Leitura profunda do seu negócio, repertório e momento atual. Daqui saem as decisões que guiam tudo.",
+                  desc: "Entendo sua especialidade dentro da ortopedia, seu público e como os pacientes chegam até você hoje.",
                 },
                 {
                   title: "Conceito",
@@ -495,7 +540,7 @@ export default function Home() {
           <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
             <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:items-start">
               <h2 className="max-w-sm text-3xl font-medium leading-tight text-gray-900 md:text-4xl">
-                Ortopedistas confiam no meu processo
+                O que meus clientes dizem
               </h2>
               <p className="max-w-xs text-sm leading-relaxed text-[#4B5563] md:justify-self-end">
                 Flexibilidade, velocidade, sem perder qualidade. Resultados notáveis.

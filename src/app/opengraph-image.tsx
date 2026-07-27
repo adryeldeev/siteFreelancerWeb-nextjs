@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
             maxWidth: 980,
           }}
         >
-          Sites profissionais com performance e foco em resultado
+          Sites para ortopedistas com SEO local e conformidade CFM
         </div>
       </div>
     ),

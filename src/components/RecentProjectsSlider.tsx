@@ -15,7 +15,7 @@ type ProjectCard = {
   mockupAlt?: string;
 };
 
-const projectCards: ProjectCard[] = [
+const mainProjectCards: ProjectCard[] = [
   {
     title: "Dr. Filipe Arruda",
     description:
@@ -42,6 +42,9 @@ const projectCards: ProjectCard[] = [
     image: "/clinicafoto.svg",
     imageAlt: "Projeto da Clínica Articulare",
   },
+];
+
+const otherProjectCards: ProjectCard[] = [
   {
     title: "QUATRO SEGUROS",
     description:
@@ -86,7 +89,7 @@ export default function RecentProjectsSlider({
   }, []);
 
   const canGoPrev = activeSlide > 0;
-  const maxSlide = isDesktop ? projectCards.length - 2 : projectCards.length - 1;
+  const maxSlide = isDesktop ? mainProjectCards.length - 2 : mainProjectCards.length - 1;
   const canGoNext = activeSlide < maxSlide;
 
   const handlePrev = () => {
@@ -106,7 +109,8 @@ export default function RecentProjectsSlider({
     : `translateX(calc(-${activeSlide} * (100% + 1rem)))`;
 
   return (
-    <section id="projetos" data-nav-theme="light" className="bg-[#F5F3EF] px-4 py-16 md:px-6 md:py-20">
+    <>
+    <section id="projetos" data-nav-theme="light" className="bg-[#F5F3EF] px-4 pb-0 pt-16 md:px-6 md:pb-0 md:pt-20">
       <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
         <div className="mb-10 flex items-start justify-between gap-5">
           <h2 className="max-w-[240px] text-xl font-medium leading-tight text-gray-900 md:max-w-[340px] md:text-3xl">
@@ -140,7 +144,7 @@ export default function RecentProjectsSlider({
             className="flex gap-4 transition-transform duration-500 md:gap-5"
             style={{ transform: sliderTransform }}
           >
-            {projectCards.map((card) => (
+            {mainProjectCards.map((card) => (
               <article
                 key={card.title}
                 className="min-w-[100%] rounded-2xl bg-white/80 p-2 shadow-[0_1px_0_rgba(0,0,0,0.06)] md:min-w-[calc(50%-0.625rem)]"
@@ -173,6 +177,46 @@ export default function RecentProjectsSlider({
           </div>
         </div>
 
+        <div className="mt-14 md:mt-16">
+          <h3 className="mb-6 text-lg font-medium text-gray-900 md:text-xl">Outros projetos</h3>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {otherProjectCards.map((card) => (
+              <article
+                key={card.title}
+                className="rounded-2xl bg-white/80 p-2 shadow-[0_1px_0_rgba(0,0,0,0.06)]"
+              >
+                <div className="relative mb-4 aspect-[16/11] overflow-hidden rounded-xl md:aspect-[16/10]">
+                  <Image
+                    src={card.image}
+                    alt={card.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                  {card.mockupImage && (
+                    <div className="pointer-events-none absolute bottom-1 left-2 z-10 h-[88%] w-[64%] md:left-3 md:h-[90%] md:w-[66%]">
+                      <Image
+                        src={card.mockupImage}
+                        alt={card.mockupAlt ?? "Mockup do projeto"}
+                        fill
+                        sizes="(max-width: 868px) 98vw, 18vw"
+                        className="object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.35)]"
+                      />
+                    </div>
+                  )}
+                </div>
+                <h3 className="text-base font-semibold text-gray-900 md:text-lg">{card.title}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:text-sm">{card.description}</p>
+                <p className="mt-3 text-base font-semibold text-gray-900 md:mt-4 md:text-lg">{card.metric}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-nav-theme="light" className="bg-[#F5F3EF] px-4 pb-16 pt-0 md:px-6 md:pb-20 md:pt-0">
+      <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
         <div className="mt-16 md:mt-20">
           <div className="relative overflow-hidden rounded-3xl bg-black px-4 py-8 md:px-14 md:py-14">
             <div className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:120px_100%] opacity-35" />
@@ -205,7 +249,7 @@ export default function RecentProjectsSlider({
                   <span className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center md:h-12 md:w-12">
                     <Image
                       src="/fotoPerfilBotãoWhatsapp.svg"
-                      alt="Foto de perfil"
+                      alt="Adryel Martins, desenvolvedor de sites para ortopedistas"
                       width={36}
                       height={36}
                       className="rounded-full object-cover"
@@ -220,5 +264,6 @@ export default function RecentProjectsSlider({
         </div>
       </div>
     </section>
+    </>
   );
 }

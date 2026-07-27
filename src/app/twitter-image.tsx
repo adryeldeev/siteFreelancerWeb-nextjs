@@ -36,7 +36,7 @@ export default function TwitterImage() {
             maxWidth: 980,
           }}
         >
-          Landing pages e sites para crescer sua presenca digital
+          Sites para ortopedistas com SEO local e conformidade CFM
         </div>
       </div>
     ),

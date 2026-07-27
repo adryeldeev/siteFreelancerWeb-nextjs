@@ -19,7 +19,9 @@ const poppins = Poppins({
 });
 
 const siteName = "Adryel Web Studio";
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://adryelweb.com.br";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.br";
+const siteDescription =
+  "Criação de sites para ortopedistas e clínicas de ortopedia, com SEO local e conformidade com as regras de publicidade médica do CFM.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -27,15 +29,7 @@ export const metadata: Metadata = {
     default: "Adryel Web Studio | Sites Profissionais que Vendem",
     template: `%s | ${siteName}`,
   },
-  description:
-    "Criacao de landing pages, sites institucionais e sistemas web com foco em performance, SEO e conversao.",
-  keywords: [
-    "criacao de sites",
-    "landing page",
-    "site institucional",
-    "desenvolvimento web",
-    "seo tecnico",
-  ],
+  description: siteDescription,
   alternates: {
     canonical: "/",
   },
@@ -44,8 +38,7 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     siteName,
     title: "Adryel Web Studio | Sites Profissionais que Vendem",
-    description:
-      "Projetos web com design sob medida, carregamento rapido e estrutura otimizada para gerar mais oportunidades.",
+    description: siteDescription,
     url: "/",
     images: [
       {
@@ -59,8 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Adryel Web Studio | Sites Profissionais que Vendem",
-    description:
-      "Landing pages e sites institucionais com foco em performance, SEO e resultado comercial.",
+    description: siteDescription,
     images: ["/twitter-image"],
   },
   robots: {

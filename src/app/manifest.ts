@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Adryel Web Studio",
     short_name: "Adryel Web",
     description:
-      "Landing pages e sites institucionais com foco em performance e conversao.",
+      "Sites para ortopedistas e clínicas de ortopedia, com SEO local e conformidade com as regras de publicidade médica do CFM.",
     start_url: "/",
     display: "standalone",
     background_color: "#f4efe4",

@@ -12,12 +12,12 @@ const faqItems: FaqItem[] = [
   {
     question: "Quanto tempo leva pra ter resultados?",
     answer:
-      "Entrego o projeto em até 20 dias. A partir daí, os primeiros resultados aparecem conforme o volume de tráfego. Sites bem posicionados costumam gerar leads qualificados já nas primeiras semanas.",
+      "Entrego o projeto em até 20 dias. A partir daí, os primeiros resultados aparecem conforme o volume de tráfego. Sites bem posicionados costumam gerar contatos de pacientes qualificados já nas primeiras semanas.",
   },
   {
     question: "Eu preciso ter tudo pronto? Textos, fotos, etc?",
     answer:
-      "Não. Escrevo toda a copy com base no diagnóstico do seu negócio. Para as imagens, oriento o que é necessário, mas o projeto não trava por falta de material.",
+      "Não. Escrevo toda a copy com base no diagnóstico do seu consultório. Para as imagens, oriento o que é necessário, mas o projeto não trava por falta de material.",
   },
   {
     question: "Isso substitui o Instagram ou outra rede?",
@@ -25,9 +25,9 @@ const faqItems: FaqItem[] = [
       "Não substitui, complementa. As redes geram atenção. O site converte essa atenção em contato qualificado, com mais autoridade e menos dependência de algoritmo.",
   },
   {
-    question: "O site pode crescer junto com o meu negócio?",
+    question: "O site pode crescer junto com o meu consultório?",
     answer:
-      "Sim. Entrego o projeto estruturado para expansão conforme seu negócio evolui: novas páginas, ajustes de posicionamento e novos cases.",
+      "Sim. Entrego o projeto estruturado para expansão conforme seu consultório evolui: novas páginas, ajustes de posicionamento e novos cases.",
   },
 ];
 
@@ -43,6 +43,9 @@ export default function FaqAccordion() {
   return (
     <section id="faq" data-nav-theme="dark" className="bg-black px-6 py-20 md:py-24">
       <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
+        <h2 className="mb-8 text-2xl font-semibold leading-tight text-white md:mb-10 md:text-4xl">
+          Perguntas frequentes
+        </h2>
         {faqItems.map((item, index) => {
           const isOpen = openItems.includes(index);
 
