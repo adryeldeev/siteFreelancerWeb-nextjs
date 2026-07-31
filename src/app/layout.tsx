@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk, Poppins } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -23,6 +24,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.b
 const siteDescription =
   "Criação de sites para ortopedistas e clínicas de ortopedia, com SEO local e conformidade com as regras de publicidade médica do CFM.";
 
+  
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
@@ -79,7 +81,18 @@ export default function RootLayout({
       lang="pt-BR"
       className={`${inter.variable} ${spaceGrotesk.variable} ${poppins.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <GoogleTagManager gtmId="GTM-5DV7JJ4W" />
+      <body className="min-h-full flex flex-col">
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5DV7JJ4W"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        {children}
+      </body>
     </html>
   );
 }
