@@ -23,14 +23,14 @@ const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappText}`;
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.br";
 
 export const metadata: Metadata = {
-  title: "Site para Ortopedista em Fortaleza | Adryel Web",
+  title: "Site para Ortopedista | Adryel Web",
   description:
     "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Site para Ortopedista em Fortaleza | Adryel Web",
+    title: "Site para Ortopedista | Adryel Web",
     description:
       "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
     url: "/",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Site para Ortopedista em Fortaleza | Adryel Web",
+    title: "Site para Ortopedista | Adryel Web",
     description:
       "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
     images: ["/twitter-image"],
@@ -106,15 +106,11 @@ const orthopedistStructuredData = {
   name: "Adryel Web Studio",
   url: siteUrl,
   description:
-    "Criação de sites para ortopedistas e clínicas de ortopedia em Fortaleza, com SEO local e conformidade com a Resolução CFM 2.336/2023.",
+    "Criação de sites para ortopedistas e clínicas de ortopedia em todo o Brasil, com SEO local e conformidade com a Resolução CFM 2.336/2023.",
   telephone: "+5585984414455",
   areaServed: {
-    "@type": "City",
-    name: "Fortaleza",
-    containedInPlace: {
-      "@type": "State",
-      name: "Ceará",
-    },
+    "@type": "Country",
+    name: "Brasil",
   },
   audience: {
     "@type": "Audience",
@@ -266,7 +262,7 @@ export default function Home() {
                 {
                   num: "1",
                   title: "Invisível na busca",
-                  desc: "O paciente procura “ortopedista em Fortaleza” e encontra o colega, não você.",
+                  desc: "O paciente procura “ortopedista perto de mim” e encontra o colega, não você.",
                 },
                 {
                   num: "2",

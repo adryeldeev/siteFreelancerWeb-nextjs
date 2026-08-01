@@ -28,7 +28,7 @@ const siteDescription =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Adryel Web Studio | Sites Profissionais que Vendem",
+    default: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     siteName,
-    title: "Adryel Web Studio | Sites Profissionais que Vendem",
+    title: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
     description: siteDescription,
     url: "/",
     images: [
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adryel Web Studio | Sites Profissionais que Vendem",
+    title: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
     description: siteDescription,
     images: ["/twitter-image"],
   },
