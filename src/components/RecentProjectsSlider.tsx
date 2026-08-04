@@ -256,7 +256,7 @@ export default function RecentProjectsSlider({
                     />
                     <span className="absolute -right-0.5 -top-0.5 h-3.5 w-3.5 rounded-full border-2 border-[#B6FF00] bg-[#57d86c]" />
                   </span>
-                  Chamar no WhatsApp
+                  Quero saber mais
                 </Link>
               </div>
             </div>

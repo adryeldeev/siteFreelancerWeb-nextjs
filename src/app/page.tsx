@@ -198,13 +198,13 @@ export default function Home() {
                     height={32}
                     className="rounded-full object-cover"
                   />
-                  Chamar no WhatsApp
+                  Quero saber mais
                 </Link>
 
                 <div className="w-full max-w-[320px] rounded-2xl bg-white px-4 py-3 shadow-xl sm:max-w-[250px] md:hidden">
-                  <p className="font-display text-2xl font-bold text-[#042C53]">4</p>
+                  <p className="font-display text-2xl font-bold text-[#042C53]">2 anos</p>
                   <p className="mt-1 text-[10px] leading-snug text-[#4B5563]">
-                    consultórios de ortopedia já atendidos, com SEO local e posicionamento estratégico
+                    criando presença digital para profissionais de saúde
                   </p>
                 </div>
               </div>
@@ -213,10 +213,9 @@ export default function Home() {
             {/* Coluna direita — prova social */}
             <div className="hidden md:flex md:justify-end">
               <div className="w-full rounded-2xl bg-white px-5 py-5 shadow-2xl md:max-w-[400px] md:px-8 md:py-7">
-                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">4</p>
+                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">2 anos</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:mt-3 md:text-sm">
-                  consultórios de ortopedia já atendidos, com SEO local e
-                  posicionamento estratégico
+                  criando presença digital para profissionais de saúde
                 </p>
               </div>
             </div>
