@@ -19,16 +19,17 @@ const poppins = Poppins({
   weight: ["400", "500", "600", "700"],
 });
 
-const siteName = "Adryel Web Studio";
+const siteName = "Adryelweb";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.br";
 const siteDescription =
-  "Criação de sites para ortopedistas e clínicas de ortopedia, com SEO local e conformidade com as regras de publicidade médica do CFM.";
+  "Sistemas de gestão, lojas virtuais, CRM e automação de atendimento feitos para o seu negócio. Entendemos sua operação, criamos a solução certa e entregamos com segurança.";
+const siteTitle = "Adryelweb | Soluções digitais sob medida para o seu negócio";
 
   
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
+    default: siteTitle,
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     siteName,
-    title: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
+    title: siteTitle,
     description: siteDescription,
     url: "/",
     images: [
@@ -47,13 +48,13 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Adryel Web Studio",
+        alt: siteTitle,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adryel Web Studio | Sites Profissionais que Lotam sua Agenda",
+    title: siteTitle,
     description: siteDescription,
     images: ["/twitter-image"],
   },

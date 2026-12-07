@@ -17,48 +17,51 @@ import {
 
 const whatsappNumber = "5585984414455";
 const whatsappText = encodeURIComponent(
-  "Olá! Quero um site profissional para meu consultório.",
+  "Olá! Quero conversar sobre uma solução para o meu negócio.",
 );
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappText}`;
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.adryelweb.com.br";
 
+const seoTitle = "Adryelweb | Soluções digitais sob medida para o seu negócio";
+const seoDescription =
+  "Sistemas de gestão, lojas virtuais, CRM e automação de atendimento feitos para o seu negócio. Entendemos sua operação, criamos a solução certa e entregamos com segurança.";
+
 export const metadata: Metadata = {
-  title: "Site para Ortopedista | Adryel Web",
-  description:
-    "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
+  title: {
+    absolute: seoTitle,
+  },
+  description: seoDescription,
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Site para Ortopedista | Adryel Web",
-    description:
-      "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
+    title: seoTitle,
+    description: seoDescription,
     url: "/",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Site para ortopedista desenvolvido pela Adryel Web Studio",
+        alt: "Adryelweb | Soluções digitais sob medida para o seu negócio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Site para Ortopedista | Adryel Web",
-    description:
-      "Criação de site para ortopedistas com posicionamento, SEO local e conformidade com a Resolução CFM 2.336/2023. Seu site no ar em 20 dias.",
+    title: seoTitle,
+    description: seoDescription,
     images: ["/twitter-image"],
   },
 };
 
 const marqueeItems = [
-  "SEO Local",
-  "Site para Ortopedista",
-  "Agendamento por WhatsApp",
-  "Conformidade CFM",
-  "Alta Performance",
-  "Site para Clínica",
+  "Sistema de Gestão",
+  "Loja Virtual",
+  "CRM",
+  "Automação de WhatsApp",
+  "Site Profissional",
+  "Sob Medida",
 ];
 
 const testimonials = [
@@ -70,15 +73,15 @@ const testimonials = [
   },
   {
     quote:
-      "O posicionamento ficou muito mais forte. Hoje os pacientes chegam com mais confiança e prontos para agendar.",
-    name: "Dra. Fernanda Lima",
-    role: "Ortopedista",
-  },
-  {
-    quote:
       "Com o novo site, os contatos ficaram muito mais qualificados e aumentamos a taxa de fechamento em poucas semanas.",
     name: "Carlos Andrade",
     role: "CEO da 4S Seguros",
+  },
+  {
+    quote:
+      "O posicionamento ficou muito mais forte. Hoje os pacientes chegam com mais confiança e prontos para agendar.",
+    name: "Dra. Fernanda Lima",
+    role: "Ortopedista",
   },
   {
     quote:
@@ -100,27 +103,27 @@ const testimonials = [
   },
 ];
 
-const orthopedistStructuredData = {
+const structuredData = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Adryel Web Studio",
+  name: "Adryelweb",
   url: siteUrl,
-  description:
-    "Criação de sites para ortopedistas e clínicas de ortopedia em todo o Brasil, com SEO local e conformidade com a Resolução CFM 2.336/2023.",
+  description: seoDescription,
   telephone: "+5585984414455",
   areaServed: {
     "@type": "Country",
     name: "Brasil",
   },
   audience: {
-    "@type": "Audience",
-    audienceType: "Ortopedistas e clínicas ortopédicas",
+    "@type": "BusinessAudience",
+    audienceType: "Empresários e empresas de todo o Brasil",
   },
   serviceType: [
-    "Site para ortopedista",
-    "Landing page para ortopedista",
-    "SEO para ortopedista",
-    "Presença digital para consultório de ortopedia",
+    "Sistema de gestão (ERP)",
+    "Loja virtual",
+    "CRM",
+    "Automação de atendimento no WhatsApp",
+    "Site profissional",
   ],
 };
 
@@ -130,7 +133,7 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(orthopedistStructuredData),
+          __html: JSON.stringify(structuredData),
         }}
       />
 
@@ -171,20 +174,21 @@ export default function Home() {
             <div className="space-y-6 md:space-y-7">
               <div className="inline-flex items-center overflow-hidden rounded-full border border-white/20 bg-[rgba(10,10,10,0.55)]">
                 <span className="px-3 py-1.5 text-[11px] font-semibold tracking-wide text-[#0978E4] md:px-4 md:py-2 md:text-sm">
-                  EM 20 DIAS
+                  SOB MEDIDA
                 </span>
                 <span className="border-l border-white/15 px-3 py-1.5 text-[11px] font-medium text-white/80 md:px-4 md:py-2 md:text-sm">
-                  Seu novo site no ar
+                  Para o seu negócio crescer
                 </span>
               </div>
               <h1 className="font-display text-[2rem] font-bold leading-tight text-white sm:text-[2.35rem] md:text-5xl lg:text-[3.2rem]">
-                Seu consultório de ortopedia merece aparecer{" "}
-                <span className="text-[#0978E4]">antes do concorrente.</span>
+                Seu negócio crescendo com{" "}
+                <span className="text-[#0978E4]">tudo no lugar.</span>
               </h1>
               <p className="max-w-md text-sm leading-relaxed text-white/60 md:text-base md:text-[#4B5563]">
-                Criação de site para ortopedistas com SEO local, agendamento
-                direto pelo WhatsApp e conformidade com as regras de
-                publicidade médica do CFM.
+                Criamos a solução digital certa para a sua operação: sistema de
+                gestão, loja virtual, CRM ou automação de atendimento. Primeiro
+                entendemos o seu negócio, depois construímos, com entrega segura
+                e acompanhamento.
               </p>
               <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center md:gap-x-7">
                 <Link
@@ -193,18 +197,19 @@ export default function Home() {
                 >
                   <Image
                     src="/fotoPerfilBotãoWhatsapp.svg"
-                    alt="Adryel Martins, desenvolvedor de sites para ortopedistas"
+                    alt="Adryel Martins, da Adryelweb"
                     width={32}
                     height={32}
                     className="rounded-full object-cover"
                   />
-                  Quero saber mais
+                  Quero conversar sobre meu negócio
                 </Link>
 
+                {/* TODO: confirmar com Adryel (número de projetos entregues) */}
                 <div className="w-full max-w-[320px] rounded-2xl bg-white px-4 py-3 shadow-xl sm:max-w-[250px] md:hidden">
-                  <p className="font-display text-2xl font-bold text-[#042C53]">2 anos</p>
+                  <p className="font-display text-2xl font-bold text-[#042C53]">+20 projetos</p>
                   <p className="mt-1 text-[10px] leading-snug text-[#4B5563]">
-                    criando presença digital para profissionais de saúde
+                    entregues para comércio, serviços e saúde
                   </p>
                 </div>
               </div>
@@ -212,10 +217,11 @@ export default function Home() {
 
             {/* Coluna direita — prova social */}
             <div className="hidden md:flex md:justify-end">
+              {/* TODO: confirmar com Adryel (número de projetos entregues) */}
               <div className="w-full rounded-2xl bg-white px-5 py-5 shadow-2xl md:max-w-[400px] md:px-8 md:py-7">
-                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">2 anos</p>
+                <p className="font-display text-3xl font-bold text-[#042C53] md:text-4xl">+20 projetos</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:mt-3 md:text-sm">
-                  criando presença digital para profissionais de saúde
+                  entregues para comércio, serviços e saúde
                 </p>
               </div>
             </div>
@@ -249,34 +255,34 @@ export default function Home() {
         </div>
 
         {/* O QUE TRAVA */}
-        <section id="pra-quem-e" data-nav-theme="light" className="bg-[#F5F3EF] px-6 py-20">
+        <section id="problemas" data-nav-theme="light" className="bg-[#F5F3EF] px-6 py-20">
           <div className="mx-auto max-w-6xl">
             <h2 className="mb-12 font-[family-name:var(--font-poppins)] text-2xl font-semibold leading-tight text-gray-900 md:text-3xl">
-              O que faz um bom ortopedista
+              O que trava o crescimento de um negócio
               <br />
-              <span className="text-[#4B5563]">ter agenda vazia:</span>
+              <span className="text-[#4B5563]">Quando a empresa cresce, o trabalho manual cresce junto.</span>
             </h2>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-4">
               {[
                 {
                   num: "1",
-                  title: "Invisível na busca",
-                  desc: "O paciente procura “ortopedista perto de mim” e encontra o colega, não você.",
+                  title: "Informações espalhadas",
+                  desc: "Caderno, planilha, WhatsApp e notinhas, cada um com um número diferente.",
                 },
                 {
                   num: "2",
-                  title: "Autoridade que não aparece",
-                  desc: "Sua formação e experiência não estão no site do jeito que estão no consultório.",
+                  title: "Tudo depende de você",
+                  desc: "Vendas, respostas e controle passam pelas suas mãos.",
                 },
                 {
                   num: "3",
-                  title: "Especialidade indefinida",
-                  desc: "Quem chega não entende se você trata joelho, coluna, ombro ou medicina esportiva.",
+                  title: "Atendimento que não para",
+                  desc: "As mesmas perguntas o dia inteiro, e o cliente esfria esperando.",
                 },
                 {
                   num: "4",
-                  title: "Caminho até a consulta",
-                  desc: "O paciente se interessa, não vê como marcar e desiste no meio.",
+                  title: "Decisão no escuro",
+                  desc: "Sem saber ao certo quanto vendeu, quanto lucrou e o que mais sai.",
                 },
               ].map((item) => (
                 <div
@@ -295,54 +301,80 @@ export default function Home() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
 
-            <div className="mt-14 border-t border-[rgba(0,0,0,0.2)] pt-10">
+        {/* SOLUÇÕES */}
+        <section id="solucoes" data-nav-theme="light" className="bg-[#F5F3EF] px-6 pb-20">
+          <div className="mx-auto max-w-6xl">
+            <h2 className="font-[family-name:var(--font-poppins)] text-2xl font-semibold leading-tight text-gray-900 md:text-3xl">
+              A solução certa para o seu negócio
+            </h2>
+            <p className="mb-12 mt-4 max-w-2xl text-sm leading-relaxed text-[#4B5563] md:text-base">
+              Cada negócio precisa de algo diferente. Por isso não vendemos
+              pacote pronto: montamos o que faz sentido para a sua operação.
+            </p>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+              {[
+                {
+                  title: "Sistema de gestão",
+                  desc: "Vendas, estoque, financeiro e relatórios em um só lugar.",
+                },
+                {
+                  title: "Loja virtual",
+                  desc: "Seus produtos online, com pedido e pagamento organizados.",
+                },
+                {
+                  title: "CRM",
+                  desc: "Todos os seus clientes e oportunidades organizados, sem perder ninguém.",
+                },
+                {
+                  title: "Automação de atendimento",
+                  desc: "WhatsApp que responde, agenda e encaminha na hora.",
+                },
+                {
+                  title: "Site profissional",
+                  desc: "Sua empresa encontrada no Google, com informação clara e contato direto.",
+                },
+              ].map((item) => (
+                <div
+                  key={item.title}
+                  className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
+                >
+                  <FaCheck className="text-lg text-[#0978E4]" aria-hidden="true" />
+                  <h3 className="mt-6 font-[family-name:var(--font-poppins)] text-sm font-semibold text-gray-900">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-[#4B5563]">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section data-nav-theme="light" className="bg-[#F5F3EF] px-6 pb-20">
+          <div className="mx-auto max-w-6xl">
+            <div className="border-t border-[rgba(0,0,0,0.2)] pt-10">
               <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_0.82fr] md:gap-10">
                 <div className="font-[family-name:var(--font-poppins)]">
                   <h3 className="text-3xl font-semibold leading-tight text-gray-900">
-                    Sites que posicionam.
+                    Primeiro entendemos.
                     <br />
-                    Agendas que lotam.
+                    Depois construímos.
                   </h3>
                   <p className="mt-8 max-w-sm text-sm leading-relaxed text-[#4B5563]">
-                    Cada decisão de design tem um motivo estratégico e você entende
-                    o porquê de cada uma.
+                    Cada decisão tem um motivo ligado à sua operação, e você
+                    entende o porquê de cada uma.
                   </p>
-
-                  <div className="mt-16 max-w-md space-y-5">
-                    <div>
-                      <div className="mb-2 flex items-center justify-between text-xs text-gray-900">
-                        <span>Sites genéricos de médico</span>
-                        <span>1-2%</span>
-                      </div>
-                      <div className="h-9 rounded-full bg-[#D1D5DB] p-1">
-                        <div className="h-full w-[11%] rounded-full bg-black" />
-                      </div>
-                      <p className="mt-2 text-xs text-[#4B5563]">
-                        Pouca clareza, sem posicionamento
-                      </p>
-                    </div>
-
-                    <div>
-                      <div className="mb-2 flex items-center justify-between text-xs text-gray-900">
-                        <span>Método Consultório à Frente</span>
-                        <span>6-12%</span>
-                      </div>
-                      <div className="h-9 rounded-full bg-[#D1D5DB] p-1">
-                        <div className="h-full w-[92%] rounded-full bg-[#2D8FFF]" />
-                      </div>
-                      <p className="mt-2 text-xs text-[#4B5563]">
-                        Foco em clareza, valor e tomada de decisão
-                      </p>
-                    </div>
-                  </div>
                 </div>
 
                 <div className="mx-auto w-full max-w-[520px] rounded-3xl bg-[#111111] p-5 md:max-w-[460px] md:p-6">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
                     <Image
                       src="/imgPerfil2.svg"
-                      alt="Adryel Martins, desenvolvedor de sites para ortopedistas, trabalhando no notebook"
+                      alt="Adryel Martins, da Adryelweb, trabalhando no notebook"
                       fill
                       className="object-cover"
                       sizes="(max-width: 768px) 100vw, 40vw"
@@ -368,12 +400,11 @@ export default function Home() {
 
                     <div className="font-[family-name:var(--font-poppins)]">
                       <h3 className="text-2xl font-medium leading-tight text-gray-900 md:text-[2rem]">
-                        Websites criados para celulares
+                        Feito para o celular
                       </h3>
                       <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#4B5563]">
-                        A maioria dos primeiros contatos acontece no celular. Estruturo
-                        o seu site para ser claro, rápido e convincente desde a
-                        primeira rolagem.
+                        Seu cliente, sua equipe e você acessam tudo pelo celular.
+                        Tudo o que criamos funciona bem em qualquer tela.
                       </p>
                     </div>
                   </div>
@@ -394,49 +425,55 @@ export default function Home() {
           </div>
         </section>
 
-        {/* CONFORMIDADE CFM */}
+        {/* SEGURANÇA */}
         <section data-nav-theme="light" className="bg-[#F5F3EF] px-6 pb-20">
           <div className="mx-auto max-w-6xl">
             <div className="rounded-3xl border border-[rgba(0,0,0,0.06)] bg-white px-6 py-10 md:px-12 md:py-14">
               <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_1fr] md:gap-14">
                 <div className="font-[family-name:var(--font-poppins)]">
                   <h2 className="text-2xl font-semibold leading-tight text-gray-900 md:text-3xl">
-                    Seu site dentro das regras do CFM
+                    Entrega com segurança
                   </h2>
                   <p className="mt-5 text-sm leading-relaxed text-[#4B5563] md:text-base">
-                    A publicidade médica é regulada pela Resolução CFM
-                    2.336/2023. Muito site bonito coloca o médico em risco de
-                    representação no CRM sem que ele perceba. Entrego o seu
-                    com identificação profissional completa, linguagem
-                    informativa e sem promessa de resultado.
+                    Antes de começar, tudo fica combinado. Durante o projeto,
+                    cada parte é revisada. Na entrega, você recebe uma solução
+                    feita para o seu negócio, pronta para o dia a dia.
                   </p>
                 </div>
 
+                {/* TODO: confirmar com Adryel (todos estes itens fazem parte de toda entrega?) */}
                 <ul className="space-y-4 font-[family-name:var(--font-poppins)]">
                   {[
-                    "Nome, CRM e RQE exibidos conforme a norma",
-                    "Comunicação informativa, sem promessa ou garantia de resultado",
-                    "Sem uso irregular de imagens de antes e depois",
-                    "Sem sensacionalismo ou linguagem de urgência comercial",
+                    {
+                      title: "Dados protegidos:",
+                      desc: "acesso com login e permissões, e informações do seu negócio guardadas com cuidado.",
+                    },
+                    {
+                      title: "Testado antes de entregar:",
+                      desc: "nada vai para o ar sem revisão.",
+                    },
+                    {
+                      title: "Do jeito que você precisa:",
+                      desc: "feito para a sua operação, não um modelo genérico.",
+                    },
+                    {
+                      title: "Contrato e transparência:",
+                      desc: "escopo, prazo e valores definidos antes de começar.",
+                    },
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-gray-900 md:text-base">
+                    <li key={item.title} className="flex items-start gap-3 text-sm leading-relaxed text-gray-900 md:text-base">
                       <FaCheck className="mt-1 shrink-0 text-sm text-emerald-500" aria-hidden="true" />
-                      <span>{item}</span>
+                      <span>
+                        <strong className="font-semibold">{item.title}</strong> {item.desc}
+                      </span>
                     </li>
                   ))}
                 </ul>
               </div>
 
               <p className="mt-10 border-t border-[rgba(0,0,0,0.08)] pt-5 text-xs text-[#4B5563]">
-                Saiba mais em{" "}
-                <Link
-                  href="https://publicidademedica.cfm.org.br"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline underline-offset-2 hover:text-gray-900"
-                >
-                  publicidademedica.cfm.org.br
-                </Link>
+                Atendemos também a área da saúde, seguindo as regras de
+                publicidade médica do CFM.
               </p>
             </div>
           </div>
@@ -446,9 +483,9 @@ export default function Home() {
         <section id="como-funciona" data-nav-theme="light" className="bg-[#F5F3EF] px-6 py-20">
           <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
             <div className="mb-10 grid grid-cols-1 gap-4 md:mb-12 md:grid-cols-2 md:items-center md:gap-8">
-              <p className="text-lg font-medium text-[#4B5563] md:text-2xl">Método Consultório à Frente</p>
+              <p className="text-lg font-medium text-[#4B5563] md:text-2xl">Do diagnóstico à entrega</p>
               <h2 className="max-w-md text-3xl font-semibold leading-tight text-gray-900 md:text-4xl">
-                Como transformo seu site em ativo de crescimento
+                Como trabalhamos
               </h2>
             </div>
 
@@ -456,19 +493,20 @@ export default function Home() {
               {[
                 {
                   title: "Diagnóstico",
-                  desc: "Entendo sua especialidade dentro da ortopedia, seu público e como os pacientes chegam até você hoje.",
+                  desc: "Entendemos como o seu negócio funciona hoje e onde estão os gargalos.",
                 },
                 {
-                  title: "Conceito",
-                  desc: "Posicionamento, mensagem e identidade definidos. O que você comunica, para quem e como.",
+                  title: "Proposta",
+                  desc: "Apresentamos a solução certa, com escopo, prazo e valor claros.",
                 },
                 {
-                  title: "Projeto",
-                  desc: "O site toma forma - estrutura, hierarquia e fluxo pensados para converter o paciente certo.",
+                  title: "Desenvolvimento",
+                  desc: "Construímos e testamos antes de entregar.",
                 },
                 {
-                  title: "Presença",
-                  desc: "Site no ar. Presença digital alinhada ao nível do seu consultório.",
+                  // TODO: confirmar com Adryel (treinamento e acompanhamento pós-entrega)
+                  title: "Entrega e acompanhamento",
+                  desc: "Colocamos no ar, treinamos sua equipe e seguimos junto depois.",
                 },
               ].map((item) => (
                 <div key={item.title} className="rounded-2xl bg-white p-6 md:p-7">
@@ -487,7 +525,7 @@ export default function Home() {
           <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
             <h2 className="max-w-xl text-3xl font-semibold leading-tight text-white md:text-3xl">
               <span className="text-[#4B5563]">O que muda quando </span>
-              seu consultório tem direção no digital.
+              seu negócio tem tudo no lugar.
             </h2>
 
             <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-6">
@@ -496,10 +534,10 @@ export default function Home() {
                 <h3 className="mt-8 text-xl font-semibold text-white">Antes</h3>
                 <ul className="mt-6 space-y-4 text-sm leading-relaxed text-white/80">
                   {[
-                    "Site que não acompanha o nível do consultóri;.",
-                    "Paciente que encontra, mas não converte;",
-                    "Presença digital que não reflete o consultório que você construiu;",
-                    "Crescimento dependente de indicação.",
+                    "Informações espalhadas;",
+                    "Tudo dependendo do dono;",
+                    "Cliente esperando resposta;",
+                    "Sem saber o resultado do mês.",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <FaXmark className="mt-0.5 shrink-0 text-base leading-none text-red-500" aria-hidden="true" />
@@ -514,10 +552,10 @@ export default function Home() {
                 <h3 className="mt-8 text-xl font-semibold text-gray-900">Depois</h3>
                 <ul className="mt-6 space-y-4 text-sm leading-relaxed text-[#4B5563]">
                   {[
-                    "Contato de pacientes ideais;",
-                    "Pacientes que chegam prontos para fechar;",
-                    "Percepção imediata de exclusividade;",
-                    "Liberdade para cobrar seu preço.",
+                    "Operação organizada;",
+                    "Processos que rodam sozinhos;",
+                    "Cliente atendido na hora;",
+                    "Números claros para decidir.",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <FaCheck className="mt-0.5 shrink-0 text-sm leading-none text-emerald-500" aria-hidden="true" />
@@ -535,7 +573,7 @@ export default function Home() {
           <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
             <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:items-start">
               <h2 className="max-w-sm text-3xl font-medium leading-tight text-gray-900 md:text-4xl">
-                O que meus clientes dizem
+                O que dizem nossos clientes
               </h2>
               <p className="max-w-xs text-sm leading-relaxed text-[#4B5563] md:justify-self-end">
                 Flexibilidade, velocidade, sem perder qualidade. Resultados notáveis.

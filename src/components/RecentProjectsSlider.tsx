@@ -7,6 +7,7 @@ import { FaArrowLeftLong, FaArrowRightLong, FaWhatsapp } from "react-icons/fa6";
 
 type ProjectCard = {
   title: string;
+  sector: string;
   description: string;
   metric: string;
   image: string;
@@ -17,36 +18,8 @@ type ProjectCard = {
 
 const mainProjectCards: ProjectCard[] = [
   {
-    title: "Dr. Filipe Arruda",
-    description:
-      "Clínica ortopédica especializada em dor e mobilidade. Posicionamos o consultório no digital e aumentamos os agendamentos.",
-    metric: "+30% agendamento",
-    image: "/familia.jpg",
-    imageAlt: "Projeto do Dr. Filipe Arruda",
-    mockupImage: "/ortopedistamockup.png",
-    mockupAlt: "Mockup do site do Dr. Filipe Arruda",
-  },
-  {
-    title: "Dr.Filipe Martins",
-    description:
-      "Website médico com foco em posicionamento digital, autoridade e experiência clara para facilitar o agendamento.",
-    metric: "Presença digital profissional",
-    image: "/drfelipemartinsnotebook.svg",
-    imageAlt: "Projeto do Dr.Filipe Martins",
-  },
-  {
-    title: "Clínica Articulare",
-    description:
-      "Projeto institucional para clínica com comunicação objetiva e layout orientado a gerar confiança no primeiro contato.",
-    metric: "Marca mais forte no digital",
-    image: "/clinicafoto.svg",
-    imageAlt: "Projeto da Clínica Articulare",
-  },
-];
-
-const otherProjectCards: ProjectCard[] = [
-  {
     title: "QUATRO SEGUROS",
+    sector: "Seguros",
     description:
       "Reposicionamos uma indenizadora de seguro de vida, com comunicação mais clara e foco em conversão.",
     metric: "60% cotações",
@@ -55,6 +28,7 @@ const otherProjectCards: ProjectCard[] = [
   },
   {
     title: "GR Pré Moldados",
+    sector: "Construção",
     description:
       "Nova presença digital para destacar autoridade da empresa e melhorar o ROI das campanhas.",
     metric: "3x ROI com tráfego pago",
@@ -62,6 +36,38 @@ const otherProjectCards: ProjectCard[] = [
     imageAlt: "Projeto da GR Pré Moldados",
     mockupImage: "/grpremoldadosMockup.png",
     mockupAlt: "Mockup do site da GR Pré Moldados",
+  },
+  {
+    title: "Dr. Filipe Arruda",
+    sector: "Saúde",
+    description:
+      "Clínica ortopédica especializada em dor e mobilidade. Posicionamos o consultório no digital e aumentamos os agendamentos.",
+    metric: "+30% agendamento",
+    image: "/familia.jpg",
+    imageAlt: "Projeto do Dr. Filipe Arruda",
+    mockupImage: "/ortopedistamockup.png",
+    mockupAlt: "Mockup do site do Dr. Filipe Arruda",
+  },
+];
+
+const otherProjectCards: ProjectCard[] = [
+  {
+    title: "Clínica Articulare",
+    sector: "Saúde",
+    description:
+      "Projeto institucional para clínica com comunicação objetiva e layout orientado a gerar confiança no primeiro contato.",
+    metric: "Marca mais forte no digital",
+    image: "/clinicafoto.svg",
+    imageAlt: "Projeto da Clínica Articulare",
+  },
+  {
+    title: "Dr. Filipe Martins",
+    sector: "Saúde",
+    description:
+      "Website médico com foco em posicionamento digital, autoridade e experiência clara para facilitar o agendamento.",
+    metric: "Presença digital profissional",
+    image: "/drfelipemartinsnotebook.svg",
+    imageAlt: "Projeto do Dr. Filipe Martins",
   },
 ];
 
@@ -114,7 +120,7 @@ export default function RecentProjectsSlider({
       <div className="mx-auto max-w-6xl font-[family-name:var(--font-poppins)]">
         <div className="mb-10 flex items-start justify-between gap-5">
           <h2 className="max-w-[240px] text-xl font-medium leading-tight text-gray-900 md:max-w-[340px] md:text-3xl">
-            Resultados de projetos recentes
+            Resultados reais
           </h2>
 
           <div className="flex items-center gap-3">
@@ -170,6 +176,7 @@ export default function RecentProjectsSlider({
                   )}
                 </div>
                 <h3 className="text-base font-semibold text-gray-900 md:text-lg">{card.title}</h3>
+                <p className="mt-0.5 text-xs font-medium uppercase tracking-wide text-[#0978E4]">{card.sector}</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:text-sm">{card.description}</p>
                 <p className="mt-3 text-base font-semibold text-gray-900 md:mt-4 md:text-lg">{card.metric}</p>
               </article>
@@ -206,6 +213,7 @@ export default function RecentProjectsSlider({
                   )}
                 </div>
                 <h3 className="text-base font-semibold text-gray-900 md:text-lg">{card.title}</h3>
+                <p className="mt-0.5 text-xs font-medium uppercase tracking-wide text-[#0978E4]">{card.sector}</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#4B5563] md:text-sm">{card.description}</p>
                 <p className="mt-3 text-base font-semibold text-gray-900 md:mt-4 md:text-lg">{card.metric}</p>
               </article>
@@ -228,18 +236,18 @@ export default function RecentProjectsSlider({
                     <FaWhatsapp size={20} />
                   </div>
                   <p className="max-w-[260px] font-[family-name:var(--font-poppins)] text-lg font-medium leading-snug text-[#9CA3AF] md:max-w-[360px] md:text-2xl">
-                    Entre em contato comigo pelo WhatsApp
+                    Entre em contato pelo WhatsApp
                   </p>
                 </div>
 
                 <h2 className="mt-7 max-w-xl font-[family-name:var(--font-poppins)] text-[2rem] font-semibold leading-[1.05] text-white md:mt-10 md:text-3xl">
-                  Seu consultório tem o site que merece?
+                  Vamos entender o seu negócio?
                 </h2>
               </div>
 
               <div className="flex flex-col justify-between md:items-start">
                 <p className="max-w-md font-[family-name:var(--font-poppins)] text-base font-medium leading-snug text-[#9CA3AF] md:text-lg">
-                  Saiba como posso ajudar seu consultório a se posicionar e criar autoridade com um website único.
+                  Conte como funciona a sua operação hoje. A gente mostra o que dá para organizar e automatizar.
                 </p>
 
                 <Link
@@ -249,14 +257,14 @@ export default function RecentProjectsSlider({
                   <span className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center md:h-12 md:w-12">
                     <Image
                       src="/fotoPerfilBotãoWhatsapp.svg"
-                      alt="Adryel Martins, desenvolvedor de sites para ortopedistas"
+                      alt="Adryel Martins, da Adryelweb"
                       width={36}
                       height={36}
                       className="rounded-full object-cover"
                     />
                     <span className="absolute -right-0.5 -top-0.5 h-3.5 w-3.5 rounded-full border-2 border-[#B6FF00] bg-[#57d86c]" />
                   </span>
-                  Quero saber mais
+                  Fale com a gente no WhatsApp
                 </Link>
               </div>
             </div>

@@ -25,7 +25,7 @@ export default function TwitterImage() {
         }}
       >
         <div style={{ fontSize: 26, fontWeight: 700, color: "#8f3319" }}>
-          ADRYEL WEB STUDIO
+          ADRYELWEB
         </div>
         <div
           style={{
@@ -36,7 +36,7 @@ export default function TwitterImage() {
             maxWidth: 980,
           }}
         >
-          Sites para ortopedistas com SEO local e conformidade CFM
+          Soluções digitais sob medida para o seu negócio
         </div>
       </div>
     ),

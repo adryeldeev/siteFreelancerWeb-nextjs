@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Adryel Web Studio",
+    name: "Adryelweb",
     short_name: "Adryel Web",
     description:
-      "Sites para ortopedistas e clínicas de ortopedia, com SEO local e conformidade com as regras de publicidade médica do CFM.",
+      "Soluções digitais sob medida para o seu negócio: sistemas de gestão, lojas virtuais, CRM, automação de atendimento e sites.",
     start_url: "/",
     display: "standalone",
     background_color: "#f4efe4",

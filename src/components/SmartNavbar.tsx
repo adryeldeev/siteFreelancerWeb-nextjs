@@ -11,11 +11,11 @@ type NavTheme = "dark" | "light";
 
 const navLinks = [
   { label: "Início", href: "#inicio" },
-  { label: "Pra quem é", href: "#pra-quem-e" },
+  { label: "Soluções", href: "#solucoes" },
   { label: "Como funciona", href: "#como-funciona" },
-  { label: "Depoimentos", href: "#depoimentos" },
   { label: "Cases", href: "#projetos" },
-  { label: "Faq", href: "#faq" },
+  { label: "Depoimentos", href: "#depoimentos" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 export default function SmartNavbar({ whatsappUrl }: SmartNavbarProps) {
@@ -99,7 +99,7 @@ export default function SmartNavbar({ whatsappUrl }: SmartNavbarProps) {
           href={whatsappUrl}
           className="rounded-lg bg-[#042C53] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#053a6e] md:px-5 md:py-2.5 md:text-sm"
         >
-          Contato
+          Fale com a gente
         </Link>
       </nav>
     </header>

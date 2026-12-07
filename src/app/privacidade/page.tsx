@@ -5,7 +5,7 @@ import SmartNavbar from "@/components/SmartNavbar";
 
 const whatsappNumber = "5585984414455";
 const whatsappText = encodeURIComponent(
-  "Olá! Quero um site profissional para meu consultório.",
+  "Olá! Quero conversar sobre uma solução para o meu negócio.",
 );
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappText}`;
 const whatsappContactUrl = `https://wa.me/${whatsappNumber}`;
@@ -70,7 +70,7 @@ export default function PrivacidadePage() {
                 <li>Telefone / WhatsApp</li>
                 <li>
                   Informações que você nos enviar espontaneamente, como
-                  mensagens ou detalhes sobre seu consultório
+                  mensagens ou detalhes sobre seu negócio
                 </li>
               </ul>
               <p className="mt-3 text-sm leading-relaxed text-[#4B5563] md:text-base">

@@ -10,24 +10,35 @@ type FaqItem = {
 
 const faqItems: FaqItem[] = [
   {
-    question: "Quanto tempo leva pra ter resultados?",
+    question: "Que tipo de solução vocês criam?",
     answer:
-      "Entrego o projeto em até 20 dias. A partir daí, os primeiros resultados aparecem conforme o volume de tráfego. Sites bem posicionados costumam gerar contatos de pacientes qualificados já nas primeiras semanas.",
+      "Sistemas de gestão, lojas virtuais, CRM, automação de atendimento no WhatsApp e sites. No diagnóstico, entendemos qual faz sentido para o seu negócio.",
   },
   {
-    question: "Eu preciso ter tudo pronto? Textos, fotos, etc?",
+    question: "Quanto tempo leva?",
     answer:
-      "Não. Escrevo toda a copy com base no diagnóstico do seu consultório. Para as imagens, oriento o que é necessário, mas o projeto não trava por falta de material.",
+      "Depende da solução. O prazo fica definido na proposta, antes de começar.",
   },
   {
-    question: "Isso substitui o Instagram ou outra rede?",
+    question: "Preciso entender de tecnologia?",
     answer:
-      "Não substitui, complementa. As redes geram atenção. O site converte essa atenção em contato qualificado, com mais autoridade e menos dependência de algoritmo.",
+      "Não. Cuidamos da parte técnica e entregamos tudo pronto para usar, com orientação para você e sua equipe.",
   },
   {
-    question: "O site pode crescer junto com o meu consultório?",
+    question: "Vocês atendem fora de Fortaleza?",
     answer:
-      "Sim. Entrego o projeto estruturado para expansão conforme seu consultório evolui: novas páginas, ajustes de posicionamento e novos cases.",
+      "Sim, atendemos empresas de todo o Brasil, com reuniões online.",
+  },
+  {
+    // TODO: confirmar com Adryel (a condição de pagamento vale para todos os tipos de projeto?)
+    question: "Como funciona o pagamento?",
+    answer: "50% no início e 50% na entrega, com contrato.",
+  },
+  {
+    // TODO: confirmar com Adryel (primeiro mês de ajustes incluso e oferta de manutenção/suporte)
+    question: "E depois da entrega?",
+    answer:
+      "O primeiro mês de ajustes é por nossa conta, e depois oferecemos manutenção e suporte.",
   },
 ];
 
